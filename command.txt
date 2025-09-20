@@ -1,0 +1,3 @@
+docker build -f Dockerfile -t sca-scanner .
+
+docker run --rm -v "${PWD}/SCA_Test:/data" sca-scanner --dir /data --output-dir /data --output sca_results_docker.json
